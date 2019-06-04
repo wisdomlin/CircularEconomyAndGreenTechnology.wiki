@@ -10,7 +10,7 @@ Example for 需求、測試、設計
 * 各種監測設施之**量測項目 (SamplingItem)**，將隨現實演進增減。
 
 ## 測試案例
-```
+```C#
 [TestMethod]
 public void TestNewCAMS_ParticulateMatters()
 {
